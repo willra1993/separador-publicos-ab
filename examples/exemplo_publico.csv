@@ -1,0 +1,14 @@
+cliente_id,idade,renda,regiao,plano,engajamento
+1001,24,2800,Sudeste,Basico,12
+1002,27,3200,Sudeste,Basico,15
+1003,31,4500,Sul,Premium,22
+1004,35,5200,Sul,Premium,24
+1005,42,6100,Nordeste,Basico,17
+1006,45,6400,Nordeste,Basico,19
+1007,29,3900,Centro-Oeste,Premium,21
+1008,30,4100,Centro-Oeste,Premium,20
+1009,51,7300,Sudeste,Premium,28
+1010,49,7000,Sudeste,Premium,27
+1011,38,5600,Sul,Basico,18
+1012,40,5800,Sul,Basico,19
+
